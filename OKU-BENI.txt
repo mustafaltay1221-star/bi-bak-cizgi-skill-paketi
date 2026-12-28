@@ -1,0 +1,25 @@
+Bİ BAK ÇİZGİ VİDEO PAKETİ
+=========================
+
+Bu dosya, "Galata Köprüsü'nü Satan Adam" videosunu hazırlayan araçların tamamını içerir:
+karakterler, martı, sahneler, müzik, efektler ve yapım adımları.
+
+iPad'de nasıl kullanılır?
+1. Zip dosyasını iPad'inde Dosyalar uygulamasına veya iCloud Drive'a kaydet. Açmana gerek yok.
+2. Claude uygulamasında yeni bir sohbet aç.
+3. Zip dosyasını sohbete ekle ve şunu yaz:
+
+   "Bu paketteki SKILL.md dosyasını oku ve kurulumu dene. Galata videosundan
+    üç deneme karesi çizip bana göster."
+
+4. Kareler doğru görünüyorsa yeni bir video isteyebilirsin:
+
+   "Bu paketle yeni bir Bi Bak çizgi videosu yapalım. Bana 10 fikir öner."
+
+Bilmen gerekenler
+- Claude'un dosya oluşturma / kod çalıştırma özelliği açık olmalı.
+- Ekran kartı olmadan çizim yavaştır. 35 saniyelik bir video bir saati aşabilir.
+- Seslendirme için ElevenLabs bağlantısı o sohbette açık olmalı. Değilse sesi
+  ElevenLabs'te kendin üretip mp3 dosyasını sohbete ekleyebilirsin.
+- Bitmiş videoyu iPad'deki YouTube uygulamasından yükleyip planlayabilirsin.
+- Pakette şifre veya hesap bilgisi yoktur.

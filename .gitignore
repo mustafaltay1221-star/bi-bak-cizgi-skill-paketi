@@ -1,0 +1,20 @@
+# installed packages
+node_modules/
+package-lock.json
+# built by proje/build.py
+proje/web/main.js
+proje/web/toon.js
+# rendered pictures, sound and video
+proje/stills/
+proje/frames/
+proje/out/
+proje/work/
+proje/*.jpg
+*.wav
+*.mp4
+__pycache__/
+# secrets
+.env
+.env.*
+*.pem
+*.key
