@@ -54,6 +54,13 @@ Measured on a 12-thread PC: about 1.8 s per frame in software mode, 0.1-0.2 s wi
 6. `python3 audio.py`. Music sits 10 dB below the voice (deliberately quieter than the temel guide's rule, for clarity), effects about 6 dB below. You cannot hear it: say so and ask the user to listen.
 7. Render all frames, `python3 finish.py slug`, look at `out/qa.jpg`, deliver the MP4 with title, description and pinned comment.
 
+## Fast flat 2D engine (`seri/`) - use this for new videos by default
+A flat 2D version of the same cast and gull (canvas only, no 3D sets): a whole video takes about a minute instead of a long render. Tell the user it is flat 2D, not the 3D look of Galata / Tencere.
+- One folder per video: `seri/videolar/<ad>/` with `script.txt`, `voice.mp3`, `words.json` (word times), `story.js` (music, effects, cover, shots). Eleven worked examples are there. Drawing helpers: `seri/engine/kit.js`; people, faces and arm poses: `seri/engine/cizim.js`; effect names: `seri/ses.py`.
+- `cd seri`; `bash dene.sh <ad>` draws 3 stills per shot into `videolar/<ad>/stills/sayfa.jpg` (LOOK at it); `bash yap.sh <ad> <dosya-adi>` makes the MP4, `kapak.jpg` and `qa.jpg` in `videolar/<ad>/out/`.
+- `w('kelime', n)` gives the frame where the n-th such word starts (from 0; exact match first, else beginning). Check repeated words such as "Kürk"/"kürk": a wrong n makes a scene start at the wrong time.
+- Titles, descriptions, tags, pinned comments and publish times: `seri/yayin/`.
+
 ## Traps already met
 - Hands covering sign text; tower, stamps or ferry cropped at the narrow frame edge; prison bar across the face; speed lines drawn over a face (keep `order: 1` and place them behind the head); bills not on the palm. All only visible in stills, so look.
 - Fonts: Windows had Arial Black, Georgia and Segoe Print. Elsewhere they fall back to DejaVu Sans, which is wider: check sign, stamp and blackboard text in stills and set `maxW` or a smaller size. Check ç ğ ı İ ö ş ü.

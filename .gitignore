@@ -19,3 +19,7 @@ __pycache__/
 *.pem
 *.key
 frames.txt
+seri/videolar/*/log.txt
+seri/videolar/*/out/
+seri/videolar/*/stills/
+seri/videolar/*/frames/
