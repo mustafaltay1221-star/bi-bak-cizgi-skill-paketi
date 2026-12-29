@@ -1,6 +1,6 @@
 # Oyunda Arkanı Dönünce Dünya Yok Olur mu? 🎮
 
-**Yayın:** 2027-01-11T14:00:00+03:00
+**Yayın:** 2027-01-02T14:00:00+03:00
 **Dosya:** seri/videolar/oyun/out/oyunda-arkani-donunce.mp4
 
 ## Açıklama

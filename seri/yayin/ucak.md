@@ -1,6 +1,6 @@
 # Uçak Camındaki Minik Delik Ne İşe Yarar? ✈️
 
-**Yayın:** 2027-01-09T14:00:00+03:00
+**Yayın:** 2027-01-01T14:00:00+03:00
 **Dosya:** seri/videolar/ucak/out/ucak-camindaki-delik.mp4
 
 ## Açıklama

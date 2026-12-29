@@ -1,6 +1,6 @@
 # Kırmızı Kart Trafik Işığından mı Çıktı? 🟥
 
-**Yayın:** 2027-01-17T14:00:00+03:00
+**Yayın:** 2027-01-05T14:00:00+03:00
 **Dosya:** seri/videolar/kart/out/kirmizi-kart.mp4
 
 ## Açıklama

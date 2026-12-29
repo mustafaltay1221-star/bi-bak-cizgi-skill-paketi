@@ -1,6 +1,6 @@
 # Futbol Sahası Neden Çizgili? ⚽
 
-**Yayın:** 2027-01-05T14:00:00+03:00
+**Yayın:** 2026-12-31T14:00:00+03:00
 **Dosya:** seri/videolar/cim/out/cim-neden-cizgili.mp4
 
 ## Açıklama

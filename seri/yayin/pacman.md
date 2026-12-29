@@ -1,6 +1,6 @@
 # Pac-Man Hayaletleri Neden Farklı Kovalar? 👻
 
-**Yayın:** 2027-01-23T14:00:00+03:00
+**Yayın:** 2027-01-08T14:00:00+03:00
 **Dosya:** seri/videolar/pacman/out/pac-man-hayaletleri.mp4
 
 ## Açıklama

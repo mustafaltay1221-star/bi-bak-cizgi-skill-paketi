@@ -1,6 +1,6 @@
 # Tencere Savaşı: Tek Atış, Bir Çorba 🍲
 
-**Yayın:** 2027-01-07T14:00:00+03:00
+**Yayın:** 2026-12-31T20:00:00+03:00
 **Dosya:** tencere/out/tencere-savasi.mp4
 
 ## Açıklama

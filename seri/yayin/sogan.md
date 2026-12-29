@@ -1,6 +1,6 @@
 # Soğan Seni Neden Ağlatır? 🧅
 
-**Yayın:** 2027-01-03T14:00:00+03:00
+**Yayın:** 2026-12-30T20:00:00+03:00
 **Dosya:** seri/videolar/sogan/out/sogan-neden-aglatir.mp4
 
 ## Açıklama
