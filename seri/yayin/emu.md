@@ -1,6 +1,6 @@
 # Kuşlara Savaş Açan Ordu: Emu Savaşı 🪶
 
-**Yayın:** 2027-01-03T14:00:00+03:00
+**Yayın:** 2027-01-02T14:00:00+03:00
 **Dosya:** seri/videolar/emu/out/emu-savasi.mp4
 
 ## Açıklama

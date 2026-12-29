@@ -1,6 +1,6 @@
 # Olimpiyat Maratonunda Arabaya Binen Adam 🚗
 
-**Yayın:** 2027-01-06T14:00:00+03:00
+**Yayın:** 2027-01-03T20:00:00+03:00
 **Dosya:** seri/videolar/maraton/out/maratonda-araba.mp4
 
 ## Açıklama

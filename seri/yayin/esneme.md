@@ -1,6 +1,6 @@
 # Bu Videoyu Esnemeden Bitirebilir misin? 🥱
 
-**Yayın:** 2027-01-04T14:00:00+03:00
+**Yayın:** 2027-01-02T20:00:00+03:00
 **Dosya:** seri/videolar/esneme/out/esnemek-bulasici.mp4
 
 ## Açıklama

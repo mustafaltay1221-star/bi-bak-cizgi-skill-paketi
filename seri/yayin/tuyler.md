@@ -1,6 +1,6 @@
 # Tüylerin Neden Diken Diken Olur? 🥶
 
-**Yayın:** 2027-01-07T14:00:00+03:00
+**Yayın:** 2027-01-04T14:00:00+03:00
 **Dosya:** seri/videolar/tuyler/out/tuylerin-neden-kalkar.mp4
 
 ## Açıklama
