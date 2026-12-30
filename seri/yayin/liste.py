@@ -2,7 +2,7 @@
 import json, os, re, shutil, html
 from datetime import datetime
 D = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(D, "..", ".."); O = f"{D}/out"; os.makedirs(O, exist_ok=True)
-YUKLENDI = {"sogan", "yeniyil", "tencere"}
+YUKLENDI = {"sogan", "yeniyil", "tencere", "mart", "oyun", "emu", "esneme", "kart", "maraton", "tuyler", "pacman", "dans", "cim", "ucak"}
 AY = {12: "Aralık", 1: "Ocak"}
 css = re.search(r"<style>.*?</style>", open(f"{O}/yukleme-listesi.html").read(), re.S)[0] if os.path.exists(f"{O}/yukleme-listesi.html") else "<style>body{font:16px system-ui;max-width:760px;margin:auto;padding:24px}textarea{width:100%}</style>"
 L = [v for v in json.load(open(f"{D}/videolar.json")) if v["ad"] not in YUKLENDI]
