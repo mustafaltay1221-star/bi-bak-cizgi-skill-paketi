@@ -168,6 +168,21 @@ def fly(): t=T(.8); return filt(np.sign(sin(2*pi*np.cumsum(190+30*sin(2*pi*3*t))
 def bite(): t=T(.16); return filt(noise(.16),900,6000)*np.exp(-t*30)*1.8
 @fx
 def bell(): return ding(990)
+@fx
+def kukre(): t=T(2.6); return (filt(noise(2.6),350,2200)*(.8+.2*sin(2*pi*3.1*t))+.7*filt(noise(2.6),120,700))*np.minimum(1,t/.12)*np.exp(-t*1.1)*np.clip((2.6-t)/.5,0,1)*1.1
+@fx
+def ag(): t=T(.5); return filt(noise(.5),1400,7000)*np.exp(-t*11)*np.minimum(1,t/.01)*(.7+.3*sin(2*pi*31*t))*1.1+pad(stamp(),.5)[:len(t)]*.5
+@fx
+def alkis():
+    o=np.zeros(int(1.8*SR))
+    for _ in range(170): c=filt(noise(.05),float(rng.uniform(700,1300)),float(rng.uniform(2800,5200)))*np.exp(-T(.05)*95); i=int(rng.uniform(0,1.72)*SR); o[i:i+len(c)]+=c[:len(o)-i]*float(rng.uniform(.25,.9))
+    return o*env(T(1.8),1.8,.12,.5)
+@fx
+def islik(): t=T(.9); return sum(sweep(f*(1+.10*sin(pi*np.clip((t-d)/.6,0,1))+.006*sin(2*pi*27*t)))*env(np.maximum(0,t-d),.6,.05,.12)*(t>d) for f,d in ((2150,0.),(2520,.12),(2870,.22)))*.22
+@fx
+def kalp(): t=T(.6); q=sweep(52+40*np.exp(-t*30))*np.exp(-t*14); return q*1.5+np.concatenate([np.zeros(int(.2*SR)),q])[:len(q)]*1.1
+@fx
+def uf(): t=T(1.4); return filt(noise(1.4),200,900)*env(t,1.4,.25,.8)*1.2
 sfx=np.zeros(N)
 for f,name,g in I["sfx"]: put(sfx,X[name](),F(f),g)
 # ---------- mix ----------
@@ -177,5 +192,7 @@ def grms(x):
     w=int(.05*SR); r=np.sqrt(np.mean(x[:len(x)//w*w].reshape(-1,w)**2,1)); return np.sqrt(np.mean(r[r>r.max()*.1]**2))
 vr=grms(voice); music*=vr*10**(-11/20)/grms(music); sfx*=vr*.46/grms(sfx); cap=.65*np.abs(voice).max(); sfx=cap*np.tanh(sfx/cap); mc=.5*np.abs(voice).max(); music=mc*np.tanh(music/mc)
 db=lambda x:20*np.log10(x/vr); print(f"{slug}: {DUR:.2f} s, music {db(grms(music)):.1f} dB, sfx {db(grms(sfx)):.1f} dB vs voice; sfx peak/voice peak {np.abs(sfx).max()/np.abs(voice).max():.2f}")
+if M.get("amb"):                             # stadium murmur under everything
+    t=np.arange(N)/SR; a=filt(rng.standard_normal(N),180,1500)*(1+.25*sin(2*pi*.31*t)+.18*sin(2*pi*.83*t+1)); music=music+a*vr*M["amb"]/grms(a)
 mix=voice+music+sfx; k=int(.05*SR); mix[-k:]*=np.linspace(1,0,k); mix*=.8/np.abs(mix).max()
 with wave.open(D+"mix_raw.wav","wb") as w: w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((mix*32767).astype(np.int16).tobytes())
